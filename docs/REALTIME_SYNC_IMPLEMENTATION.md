@@ -1,7 +1,7 @@
 # Real-Time Item Availability Synchronization & Request Conflict Prevention
 
 ## Overview
-This document describes the implementation of real-time synchronization and conflict prevention for item availability in Zeroly, addressing issue #21.
+This document describes the implementation of real-time synchronization and conflict prevention for item availability in ReWorth, addressing issue #21.
 
 ## Problem Statement
 When multiple users interact with the same listing simultaneously, item availability may not update instantly across all clients, leading to:

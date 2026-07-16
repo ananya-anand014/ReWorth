@@ -73,7 +73,7 @@ const WalletPage = () => {
         key: import.meta.env.VITE_RAZORPAY_KEY_ID || "rzp_test_mock_key",
         amount: order.amount,
         currency: order.currency,
-        name: "Zeroly EcoSeeds",
+        name: "ReWorth EcoSeeds",
         description: `Purchase of ${pack.seeds} EcoSeeds`,
         order_id: order.id,
         handler: async function (response) {

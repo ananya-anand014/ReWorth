@@ -14,8 +14,8 @@ import { Button } from "@/components/ui/button";
 const FAQPage = () => {
   const faqs = [
     {
-      question: "What is Zeroly's main mission?",
-      answer: "Zeroly is a sustainable sharing platform where individuals can donate or request unused items. Our goal is to reduce landfill waste, promote the circular economy, and build stronger, more resourceful local communities.",
+      question: "What is ReWorth's main mission?",
+      answer: "ReWorth is a sustainable sharing platform where individuals can donate or request unused items. Our goal is to reduce landfill waste, promote the circular economy, and build stronger, more resourceful local communities.",
       value: "item-1"
     },
     {
@@ -25,12 +25,12 @@ const FAQPage = () => {
     },
     {
       question: "Can I request an item if I don't have anything to donate?",
-      answer: "Absolutely! Zeroly is designed for both donors and recipients. You can browse and request items you need, even if you don't currently have anything to give away. The goal is to ensure items find a good home.",
+      answer: "Absolutely! ReWorth is designed for both donors and recipients. You can browse and request items you need, even if you don't currently have anything to give away. The goal is to ensure items find a good home.",
       value: "item-3"
     },
     {
       question: "Is there any cost to use the platform?",
-      answer: "No, Zeroly is completely free to use. All items listed on the platform must be offered for free. We do not allow the selling of items—only sharing and donating.",
+      answer: "No, ReWorth is completely free to use. All items listed on the platform must be offered for free. We do not allow the selling of items—only sharing and donating.",
       value: "item-4"
     },
     {
@@ -85,7 +85,7 @@ const FAQPage = () => {
             </span>
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground font-medium max-w-2xl mx-auto">
-            Everything you need to know about sharing, requesting, and building a sustainable future with Zeroly.
+            Everything you need to know about sharing, requesting, and building a sustainable future with ReWorth.
           </p>
         </motion.div>
 

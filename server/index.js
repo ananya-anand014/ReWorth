@@ -27,8 +27,8 @@ const PORT = process.env.PORT || 5001;
 
 const allowedOrigins = [
     'http://localhost:5173',
-    'https://zeroly.netlify.app',
-    'https://zeroly-production.up.railway.app',
+    'https://reworth.netlify.app',
+    'https://reworth-production.up.railway.app',
 ];
 
 const corsOptions = {

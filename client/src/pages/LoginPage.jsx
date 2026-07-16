@@ -18,7 +18,7 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
-import logo from "../assets/Zerolylogo.png";
+import logo from "../assets/ReWorthlogo.png";
 
 const LoginPage = () => {
   const [email, setEmail] = useState("");
@@ -114,7 +114,7 @@ const LoginPage = () => {
 
         <div className="relative z-10">
           <Link to="/">
-            <img src={logo} alt="Zeroly Logo" className="h-10" />
+            <img src={logo} alt="ReWorth Logo" className="h-10" />
           </Link>
         </div>
 
@@ -136,7 +136,7 @@ const LoginPage = () => {
         </motion.div>
 
         <div className="relative z-10 text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Zeroly Platform. All rights reserved.
+          © {new Date().getFullYear()} ReWorth Platform. All rights reserved.
         </div>
       </div>
 
@@ -146,7 +146,7 @@ const LoginPage = () => {
           
           <div className="lg:hidden flex justify-center mb-8">
             <Link to="/">
-              <img src={logo} alt="Zeroly Logo" className="h-12" />
+              <img src={logo} alt="ReWorth Logo" className="h-12" />
             </Link>
           </div>
 

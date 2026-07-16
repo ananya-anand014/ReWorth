@@ -1,6 +1,6 @@
-# Contributing to Zeroly
+# Contributing to ReWorth
 
-Thanks for your interest in contributing to Zeroly. This guide explains how to set up the project, follow our style rules, and submit high-quality pull requests.
+Thanks for your interest in contributing to ReWorth. This guide explains how to set up the project, follow our style rules, and submit high-quality pull requests.
 
 ## Getting Started
 
@@ -10,8 +10,8 @@ Thanks for your interest in contributing to Zeroly. This guide explains how to s
 2. Clone your fork locally:
 
 ```bash
-git clone https://github.com/<your-username>/zeroly.git
-cd zeroly
+git clone https://github.com/<your-username>/ReWorth.git
+cd ReWorth
 ```
 
 ### 2) Create a branch

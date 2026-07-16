@@ -107,15 +107,15 @@ const HomePage = () => {
           
           <div className="relative z-10 max-w-4xl mx-auto text-center">
             <h2 className="text-4xl md:text-5xl font-extrabold text-foreground mb-8"> 
-              About <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-teal-400">Zeroly</span>
+              About <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-teal-400">ReWorth</span>
             </h2>
             <div className="text-foreground/90 leading-relaxed text-lg text-left space-y-6 bg-background/40 p-8 rounded-2xl backdrop-blur-md border border-border/50 shadow-sm">
               <p>
-                <strong>Zeroly is a sustainable sharing platform that connects people who want to donate unused items with those who need them. Our goal is to reduce waste, promote reuse, and support a circular economy.
+                <strong>ReWorth is a sustainable sharing platform that connects people who want to donate unused items with those who need them. Our goal is to reduce waste, promote reuse, and support a circular economy.
                 We focus on local giving, encouraging communities to declutter responsibly, conserve resources, and strengthen social bonds.</strong>
               </p>
               <p>
-                Every item shared on Zeroly helps create a greener, cleaner, and more connected world.
+                Every item shared on ReWorth helps create a greener, cleaner, and more connected world.
               </p>
               <div className="grid md:grid-cols-2 gap-6 mt-6 pt-6 border-t border-border/50">
                 <div>

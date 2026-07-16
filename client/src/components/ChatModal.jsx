@@ -20,7 +20,7 @@ const ChatModal = ({ isOpen, onClose }) => {
 
        
         <div className="text-center pb-3 border-b border-gray-200 mb-4">
-          <h2 className="text-xl font-semibold text-emerald-700">Zeroly Chat Assistant</h2>
+          <h2 className="text-xl font-semibold text-emerald-700">ReWorth Chat Assistant</h2>
         </div>
 
         <div className="flex-1 overflow-hidden">

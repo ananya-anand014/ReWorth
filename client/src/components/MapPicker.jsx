@@ -16,7 +16,7 @@ const LocationMarker = ({ onLocationSelect, mapRef }) => {
       `https://nominatim.openstreetmap.org/reverse?lat=${lat}&lon=${lng}&format=json`,
       {
         headers: {
-          "User-Agent": "zeroly-app/1.0 (contact@example.com)",
+          "User-Agent": "reworth-app/1.0 (contact@example.com)",
         },
       }
     )
@@ -62,7 +62,7 @@ const MapPicker = ({ onLocationSelect }) => {
         `https://nominatim.openstreetmap.org/search?q=${encodeURIComponent(searchQuery)}&format=json&limit=1`,
         {
           headers: {
-            "User-Agent": "zeroly-app/1.0 (contact@example.com)",
+            "User-Agent": "reworth-app/1.0 (contact@example.com)",
           },
         }
       );

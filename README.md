@@ -1,11 +1,11 @@
-# 🚀 Zeroly — Hyperlocal Community Reuse & Swap Platform
+# 🚀 ReWorth — Hyperlocal Community Reuse & Swap Platform
 
 *Turn unused goods into community good, lead a zero-waste lifestyle, and gamify sustainability.*
 
 
 ## 🌟 About the Project
 
-**Zeroly** is a state-of-the-art, high-performance hyperlocal community reuse and swap marketplace. Built for maximum speed, ease of use, and premium aesthetics, Zeroly gamifies the zero-waste process. It enables neighbors to effortlessly swap, request, and donate usable goods within their immediate vicinity—fostering community bond and shrinking carbon footprints.
+**ReWorth** is a state-of-the-art, high-performance hyperlocal community reuse and swap marketplace. Built for maximum speed, ease of use, and premium aesthetics, ReWorth gamifies the zero-waste process. It enables neighbors to effortlessly swap, request, and donate usable goods within their immediate vicinity—fostering community bond and shrinking carbon footprints.
 
 ### ✨ Key Features
 
@@ -21,7 +21,7 @@
 
 ## 🏗️ System Architecture & Workflow
 
-Zeroly utilizes a modern microservice-inspired architecture where the React SPA securely communicates with a Node/Express REST & WebSocket gateway. Real-time events, file systems, and databases are seamlessly integrated to guarantee high performance and scalability.
+ReWorth utilizes a modern microservice-inspired architecture where the React SPA securely communicates with a Node/Express REST & WebSocket gateway. Real-time events, file systems, and databases are seamlessly integrated to guarantee high performance and scalability.
 
 ```mermaid
 graph TD
@@ -47,7 +47,7 @@ graph TD
 
 ## 🏆 The EcoCoin Economy & Progress Tiers
 
-Zeroly encourages zero-waste behaviors by gamifying community engagement with **EcoCoins**. Users earn coins by performing environment-friendly actions and climb the community leaderboard.
+ReWorth encourages zero-waste behaviors by gamifying community engagement with **EcoCoins**. Users earn coins by performing environment-friendly actions and climb the community leaderboard.
 
 ### 🪙 Earning EcoCoins
 
@@ -136,7 +136,7 @@ This scans all server JS files for patterns that indicate credential/PII leakage
 ## 📁 Repository Structure
 
 ```
-Zeroly/
+ReWorth/
 ├── client/                     # Frontend Client Engine
 │   ├── src/
 │   │   ├── api.js              # Centralized Axios API Config
@@ -203,8 +203,8 @@ Ensure you have the following installed on your machine:
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/yourusername/zeroly.git
-cd zeroly
+git clone https://github.com/yourusername/ReWorth.git
+cd ReWorth
 ```
 
 ### 2️⃣ Backend Configuration & Start

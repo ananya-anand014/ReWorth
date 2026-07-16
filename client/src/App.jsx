@@ -53,7 +53,7 @@ function App() {
   useEffect(() => {
     if (offlineReady) {
       toast.success("App ready to work offline", {
-        description: "You can now install Zeroly and use it without a connection.",
+        description: "You can now install ReWorth and use it without a connection.",
         duration: 5000,
         onDismiss: () => setOfflineReady(false),
       });

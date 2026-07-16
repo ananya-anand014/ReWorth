@@ -9,7 +9,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { UserPlus, Leaf, Eye, EyeOff } from "lucide-react";
 import { GoogleLogin } from "@react-oauth/google";
-import logo from "../assets/Zerolylogo.png";
+import logo from "../assets/ReWorthlogo.png";
 
 const RegisterPage = () => {
   const [name, setName] = useState("");
@@ -64,7 +64,7 @@ const [confirmPasswordError, setConfirmPasswordError] = useState('');
 
       if (typeof login === "function") {
         login(data);
-        toast.success("Registration successful! Welcome to Zeroly!");
+        toast.success("Registration successful! Welcome to ReWorth!");
         navigate("/");
       } else {
         console.warn("AuthContext login function is not available.");
@@ -101,7 +101,7 @@ const [confirmPasswordError, setConfirmPasswordError] = useState('');
 
         <div className="relative z-10">
           <Link to="/">
-            <img src={logo} alt="Zeroly Logo" className="h-10" />
+            <img src={logo} alt="ReWorth Logo" className="h-10" />
           </Link>
         </div>
 
@@ -124,7 +124,7 @@ const [confirmPasswordError, setConfirmPasswordError] = useState('');
         </motion.div>
 
         <div className="relative z-10 text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Zeroly Platform. All rights reserved.
+          © {new Date().getFullYear()} ReWorth Platform. All rights reserved.
         </div>
       </div>
 
@@ -134,7 +134,7 @@ const [confirmPasswordError, setConfirmPasswordError] = useState('');
           
           <div className="lg:hidden flex justify-center mb-8">
             <Link to="/">
-              <img src={logo} alt="Zeroly Logo" className="h-12" />
+              <img src={logo} alt="ReWorth Logo" className="h-12" />
             </Link>
           </div>
 
@@ -147,7 +147,7 @@ const [confirmPasswordError, setConfirmPasswordError] = useState('');
               Create an account
             </h2>
             <p className="text-muted-foreground mb-8 text-center lg:text-left">
-              Fill in your details to get started with Zeroly.
+              Fill in your details to get started with ReWorth.
             </p>
 
             <form onSubmit={handleSubmit} className="space-y-6">

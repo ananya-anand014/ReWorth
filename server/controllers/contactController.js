@@ -54,7 +54,7 @@ export const submitContact = async (req, res) => {
     );
 
     res.status(201).json({
-      message: "Thank you for your message! The Zeroly team will get back to you soon.",
+      message: "Thank you for your message! The ReWorth team will get back to you soon.",
       contactId: savedContact._id,
     });
   } catch (error) {

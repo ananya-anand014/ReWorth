@@ -85,7 +85,7 @@ const ContactPage = () => {
           <h1 className="text-4xl md:text-5xl font-extrabold text-foreground tracking-tight mb-4">
             Let's Connect. Share. <br className="hidden md:block" />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-400">
-              Build a sustainable future with Zeroly
+              Build a sustainable future with ReWorth
             </span>
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground font-medium max-w-2xl mx-auto">
@@ -114,8 +114,8 @@ const ContactPage = () => {
                       </div>
                       <div>
                         <h4 className="text-sm font-semibold text-muted-foreground uppercase tracking-wider mb-1">Email Support</h4>
-                        <p className="text-base font-medium text-foreground">support@zeroly.com</p>
-                        <p className="text-base font-medium text-foreground">hello@zeroly.com</p>
+                        <p className="text-base font-medium text-foreground">support@reworth.com</p>
+                        <p className="text-base font-medium text-foreground">hello@reworth.com</p>
                       </div>
                     </div>
 

@@ -138,7 +138,7 @@ const UploadPage = () => {
         cloudinaryFormData.append("api_key", signData.apiKey);
         cloudinaryFormData.append("timestamp", signData.timestamp);
         cloudinaryFormData.append("signature", signData.signature);
-        cloudinaryFormData.append("folder", "zeroly");
+        cloudinaryFormData.append("folder", "reworth");
         
         const cloudinaryRes = await axios.post(
           `https://api.cloudinary.com/v1_1/${signData.cloudName}/image/upload`,

@@ -87,16 +87,14 @@ const Footer = () => {
             <h4 className="font-bold text-lg mb-4">Contact Us</h4>
             <div className="text-sm text-emerald-100/80 space-y-2">
               <p>
-                Headquarters: Jabalpur, Madhya Pradesh, (482001)
-                <br />
-                India
+                Headquarters: Jamshedpur, Jharkhand, India
               </p>
               <p className="mt-4">
                 <strong className="text-white">Phone:</strong> +91 8269XXXXXX <br/>
                 +91 6260XXXXXX
               </p>
               <p>
-                <strong className="text-white">Email:</strong> info@zeroly.com
+                <strong className="text-white">Email:</strong> info@reworth.com
               </p>
             </div>
           </div>
@@ -131,12 +129,12 @@ const Footer = () => {
           <p className="mb-2 sm:mb-0 sm:mr-4 text-emerald-100/80 text-sm">
             © Copyright{" "}
             <strong className="text-white">
-              <span>Zeroly</span>
+              <span>ReWorth</span>
             </strong>
             . All Rights Reserved
           </p>
           <p className="text-sm sm:mr-4 text-emerald-100/80">
-            Designed by Team Zeroly
+            Developed by Ananya Anand, headquarter Jamshedpur
           </p>
          
           <a

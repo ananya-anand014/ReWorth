@@ -65,7 +65,7 @@ const Hero = forwardRef((props, ref) => {
             variants={itemVariants}
             className="text-lg md:text-xl text-muted-foreground mb-10 max-w-2xl leading-relaxed"
           >
-            Zeroly is a smart, interactive platform for local reuse and sharing. 
+            ReWorth is a smart, interactive platform for local reuse and sharing. 
             Connect with your community, declutter responsibly, and help reduce global waste.
           </motion.p>
 

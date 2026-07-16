@@ -13,8 +13,8 @@ export default defineConfig({
         registerType: 'autoUpdate',
         includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'masked-icon.svg'],
         manifest: {
-          name: 'Zeroly',
-          short_name: 'Zeroly',
+          name: 'ReWorth',
+          short_name: 'ReWorth',
           description: 'Community reuse and bartering platform',
           theme_color: '#10b981',
           background_color: '#ffffff',

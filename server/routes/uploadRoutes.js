@@ -12,7 +12,7 @@ router.get("/signature", protect, (req, res) => {
         
         const paramsToSign = {
             timestamp: timestamp,
-            folder: "zeroly"
+            folder: "reworth"
         };
         
         const signature = cloudinary.utils.api_sign_request(

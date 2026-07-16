@@ -3,8 +3,8 @@ import axios from 'axios';
 async function test() {
   try {
     const loginRes = await axios.post('http://localhost:5001/api/users/login', {
-      email: 'zerolyadmin@gmail.com',
-      password: 'zeroly123'
+      email: 'reworthadmin@gmail.com',
+      password: 'reworth123'
     });
     const token = loginRes.data.token;
     console.log("Logged in successfully. Token:", token.substring(0, 20) + "...");
