@@ -104,6 +104,7 @@ const EditItemModal = ({ isOpen, onClose, item, onEditSuccess }) => {
               <option value="Home">Home</option>
               <option value="Toys">Toys</option>
               <option value="Sports">Sports</option>
+              <option value="Hostel Essentials">Hostel Essentials</option>
               <option value="Other">Other</option>
             </select>
           </div>

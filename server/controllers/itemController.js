@@ -27,7 +27,7 @@ export const getItemById = async(req, res) => {
 
 export const createItem = async(req, res) => {
     try {
-        const { name, description, category, imageUrl, imagePublicId, address, location, ecoSeeds } = req.body;
+        const { name, description, category, imageUrl, imagePublicId, address, location, ecoSeeds, campusPickup } = req.body;
 
         const item = new Item({
             name,
@@ -39,6 +39,7 @@ export const createItem = async(req, res) => {
             ecoSeeds: ecoSeeds || 10,
             location: location ? { type: 'Point', coordinates: location } : undefined,
             user: req.user._id,
+            campusPickup: campusPickup === true || campusPickup === 'true',
         });
 
         const createdItem = await item.save();
@@ -309,7 +310,7 @@ export const updateItem = async(req, res) => {
             return res.status(403).json({ message: "Not authorized to update this item" });
         }
 
-        const { name, description, category, address, ecoSeeds } = req.body;
+        const { name, description, category, address, ecoSeeds, campusPickup } = req.body;
 
         // Apply updates
         if (name) item.name = name;
@@ -317,6 +318,9 @@ export const updateItem = async(req, res) => {
         if (category) item.category = category;
         if (address) item.address = address;
         if (ecoSeeds) item.ecoSeeds = ecoSeeds;
+        if (campusPickup !== undefined) {
+            item.campusPickup = campusPickup === true || campusPickup === 'true';
+        }
 
         const updatedItem = await item.save();
         res.json(updatedItem);

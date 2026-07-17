@@ -165,7 +165,7 @@ const WalletPage = () => {
                 <CardHeader className="text-center pb-2">
                   <CardTitle className="text-lg">{pack.name}</CardTitle>
                   <CardDescription>
-                    <span className="text-2xl font-bold text-foreground block mt-2">${pack.price}</span>
+                    <span className="text-2xl font-bold text-foreground block mt-2">₹{pack.inr}</span>
                   </CardDescription>
                 </CardHeader>
                 <CardContent className="text-center flex-grow">

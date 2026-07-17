@@ -9,7 +9,7 @@ import { motion } from "framer-motion";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { MapPin, MessageCircle, HandHeart, Info, Navigation, Share2, Coins } from "lucide-react";
+import { MapPin, MessageCircle, HandHeart, Info, Navigation, Share2, Coins, CheckCircle2 } from "lucide-react";
 
 const API_BASE_URL = "http://localhost:5001/api"; 
 
@@ -234,6 +234,16 @@ const ItemDetailsPage = () => {
                         <p className="font-medium text-foreground">{item.address || "Location hidden until requested"}</p>
                       </div>
                     </div>
+
+                    {item.campusPickup && (
+                      <div className="flex items-center gap-3 text-emerald-800 bg-emerald-500/10 dark:text-emerald-300 dark:bg-emerald-500/20 p-4 rounded-2xl border border-emerald-500/30">
+                        <CheckCircle2 className="w-6 h-6 text-emerald-500 shrink-0" />
+                        <div>
+                          <p className="text-xs font-semibold uppercase tracking-wider mb-1">Campus Handover</p>
+                          <p className="font-medium">Campus pickup is available at NIT Jamshedpur!</p>
+                        </div>
+                      </div>
+                    )}
                   </div>
 
                   {/* Actions */}

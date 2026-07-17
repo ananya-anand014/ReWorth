@@ -28,7 +28,7 @@ import { Camera, MapPin, AlignLeft, ArrowRight, ArrowLeft, CheckCircle2 } from "
 
 const API_BASE_URL = "http://localhost:5001/api";
 
-const CATEGORIES = ["Electronics", "Furniture", "Books", "Clothing", "Appliances", "Other"];
+const CATEGORIES = ["Electronics", "Furniture", "Books", "Clothing", "Appliances", "Hostel Essentials", "Other"];
 const CONDITIONS = ["New", "Like New", "Good", "Fair", "Poor"];
 
 const UploadPage = () => {
@@ -42,6 +42,7 @@ const UploadPage = () => {
     category: "Other",
     condition: "Good",
     ecoSeeds: 10,
+    campusPickup: false,
   });
   const [image, setImage] = useState(null);
   const [preview, setPreview] = useState(null);
@@ -162,6 +163,7 @@ const UploadPage = () => {
         imageUrl: imageUrl,
         imagePublicId: imagePublicId,
         ecoSeeds: Number(formData.ecoSeeds),
+        campusPickup: formData.campusPickup,
       };
 
       const config = {
@@ -306,6 +308,28 @@ const UploadPage = () => {
                             {CONDITIONS.map(cond => <SelectItem key={cond} value={cond}>{cond}</SelectItem>)}
                           </SelectContent>
                         </Select>
+                      </div>
+                    </div>
+
+                    <div className="flex items-center space-x-3 bg-background/50 border border-input rounded-md p-4 mt-6 transition-all duration-300 hover:border-primary/50">
+                      <input
+                        id="campusPickup"
+                        name="campusPickup"
+                        type="checkbox"
+                        checked={formData.campusPickup}
+                        onChange={(e) => setFormData({ ...formData, campusPickup: e.target.checked })}
+                        className="h-5 w-5 rounded border-input text-primary focus:ring-primary bg-background cursor-pointer accent-primary"
+                      />
+                      <div className="grid gap-1.5 leading-none">
+                        <label
+                          htmlFor="campusPickup"
+                          className="text-sm font-semibold leading-none cursor-pointer text-foreground"
+                        >
+                          Campus Pickup Available
+                        </label>
+                        <p className="text-xs text-muted-foreground">
+                          Check this if you can handover the item on the NIT Jamshedpur campus.
+                        </p>
                       </div>
                     </div>
                   </CardContent>

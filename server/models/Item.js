@@ -42,6 +42,10 @@ const itemSchema = new mongoose.Schema({
         type: Number,
         default: 0
     },
+    campusPickup: {
+        type: Boolean,
+        default: false
+    },
 
     reviews: [reviewSchema],
     numReviews: { type: Number, default: 0 },

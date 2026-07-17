@@ -286,7 +286,7 @@ const LoginPage = () => {
                 onSuccess={async (credentialResponse) => {
                   try {
                     setLoading(true);
-                    const { data } = await api.post("/api/users/google-login", {
+                    const { data } = await api.post("/users/google-login", {
                       token: credentialResponse.credential,
                     });
             

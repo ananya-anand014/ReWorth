@@ -26,8 +26,8 @@ import {
   Search, 
   X, 
   History, 
-  TrendingUp, 
-  MapPin 
+  MapPin,
+  Bed
 } from "lucide-react";
 
 const API_BASE_URL = "http://localhost:5001/api";
@@ -39,6 +39,7 @@ const CATEGORIES_WITH_ICONS = [
   { name: "Books", icon: BookOpen },
   { name: "Clothing", icon: Shirt },
   { name: "Appliances", icon: Flame },
+  { name: "Hostel Essentials", icon: Bed },
   { name: "Other", icon: MoreHorizontal },
 ];
 
@@ -142,9 +143,15 @@ const ExplorePage = () => {
       if (keyword) query += `&q=${encodeURIComponent(keyword)}`;
       if (category !== "All") query += `&category=${encodeURIComponent(category)}`;
       
-      const realRad = radius === "all" || !radius ? "" : radius;
-      const realLat = lat || (userLocation ? userLocation.lat : null);
-      const realLng = lng || (userLocation ? userLocation.lng : null);
+      let realRad = radius === "all" || !radius ? "" : radius;
+      let realLat = lat || (userLocation ? userLocation.lat : null);
+      let realLng = lng || (userLocation ? userLocation.lng : null);
+      
+      if (radius === "nit") {
+        realRad = "2"; // Use 2 km radius for NIT Campus
+        realLat = 22.7769;
+        realLng = 86.1425;
+      }
       
       if (realRad && realLat && realLng) {
         query += `&radius=${realRad}&lat=${realLat}&lng=${realLng}`;
@@ -208,7 +215,9 @@ const ExplorePage = () => {
 
     const realRad = radius === "all" || !radius ? "" : radius;
     if (realRad) {
-      if (userLocation) {
+      if (radius === "nit") {
+        fetchItems(null, null, 1, false);
+      } else if (userLocation) {
         fetchItems(userLocation.lat, userLocation.lng, 1, false);
       } else {
         try {
@@ -230,7 +239,9 @@ const ExplorePage = () => {
     setPage(1);
     const realRad = newRadius === "all" || !newRadius ? "" : newRadius;
     if (realRad) {
-      if (userLocation) {
+      if (newRadius === "nit") {
+        fetchItems(null, null, 1, false);
+      } else if (userLocation) {
         fetchItems(userLocation.lat, userLocation.lng, 1, false);
       } else {
         try {
@@ -252,8 +263,14 @@ const ExplorePage = () => {
     if (page < pages) {
       const nextPage = page + 1;
       const realRad = radius === "all" || !radius ? "" : radius;
-      if (realRad && userLocation) {
-        fetchItems(userLocation.lat, userLocation.lng, nextPage, true);
+      if (realRad) {
+        if (radius === "nit") {
+          fetchItems(null, null, nextPage, true);
+        } else if (userLocation) {
+          fetchItems(userLocation.lat, userLocation.lng, nextPage, true);
+        } else {
+          fetchItems(null, null, nextPage, true);
+        }
       } else {
         fetchItems(null, null, nextPage, true);
       }
@@ -461,6 +478,7 @@ const ExplorePage = () => {
                 </SelectTrigger>
                 <SelectContent>
                   <SelectItem value="all">Any distance</SelectItem>
+                  <SelectItem value="nit">NIT Campus (&lt; 2 km)</SelectItem>
                   <SelectItem value="5">Neighborhood (&lt; 5 km)</SelectItem>
                   <SelectItem value="15">City-wide (&lt; 15 km)</SelectItem>
                   <SelectItem value="50">Regional (&lt; 50 km)</SelectItem>

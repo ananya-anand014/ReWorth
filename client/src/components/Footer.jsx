@@ -134,7 +134,7 @@ const Footer = () => {
             . All Rights Reserved
           </p>
           <p className="text-sm sm:mr-4 text-emerald-100/80">
-            Developed by Ananya Anand, headquarter Jamshedpur
+            Developed by <strong className="text-white">Ananya Anand</strong>, Jamshedpur
           </p>
          
           <a
