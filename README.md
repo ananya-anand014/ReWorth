@@ -203,7 +203,7 @@ Ensure you have the following installed on your machine:
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/yourusername/ReWorth.git
+git clone https://github.com/ananya-anand014/ReWorth.git
 cd ReWorth
 ```
 
@@ -271,14 +271,6 @@ cd ReWorth
 
 ---
 
-## 🤝 Contributing
-
-Contributions are welcome. Please read the contributing guide before opening issues or pull requests:
-
-- [CONTRIBUTING.md](CONTRIBUTING.md)
-
----
-
 ## 📡 API Endpoints Reference
 
 ### 🔐 Authentication Routes (`/api/users`)
@@ -310,12 +302,9 @@ Contributions are welcome. Please read the contributing guide before opening iss
 
 ---
 
-## 🧑‍💻 Team
+## 🧑‍💻 Creator
 
-*   🛡️ **Samarth Khare** — Team Leader & Architect
-*   ✨ **Sneha** — Core UI Developer
-*   ⚡ **Shivam Gupta** — Core Backend Engineer
-*   🌟 **Prateek Amar Batham** — Core Full-Stack Integration Developer
+*   **Ananya Anand** — Full-Stack Developer
 
 ---
 
